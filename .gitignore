@@ -1,0 +1,16 @@
+# Documentation and non-app assets
+/Documentation/
+/Images/
+/UI Mockups/
+
+# Local environment and editor files
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#342318">
+  <title>Before I Kick the Bucket — Explorer's Desk</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="desk-grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <button class="brand" data-view="home" aria-label="Return to the explorer's desk">
+      <span class="brand-mark">✦</span>
+      <span><strong>Before I Kick the Bucket</strong><small>PERSONAL TRAVEL JOURNAL</small></span>
+    </button>
+    <div class="topbar-note"><span class="status-dot"></span> YOUR PRIVATE EXPLORER'S DESK</div>
+    <button class="icon-button help-button" title="About this prototype" aria-label="About this prototype" data-action="about">i</button>
+  </header>
+
+  <main id="app" class="app-shell">
+    <nav class="side-nav" aria-label="Main navigation">
+      <div class="nav-caption">THE DESK</div>
+      <button class="nav-item active" data-view="home"><span class="nav-icon">⌂</span><span>Overview</span></button>
+      <button class="nav-item" data-view="notebook"><span class="nav-icon">▤</span><span>Notebook</span><span class="nav-count" id="nav-entry-count"></span></button>
+      <button class="nav-item" data-view="map"><span class="nav-icon">◎</span><span>Map</span></button>
+      <button class="nav-item" data-view="journal"><span class="nav-icon">▧</span><span>Journal</span><span class="nav-count" id="nav-destination-count"></span></button>
+      <div class="nav-divider"></div>
+      <div class="nav-camera"><span class="camera-glyph">▣</span><span>Camera</span><small>COMING SOON</small></div>
+      <div class="nav-footnote">“The journey of a thousand miles begins with a single step.”<br><span>— Lao Tzu</span></div>
+    </nav>
+
+    <section class="workspace">
+      <div id="view-root" aria-live="polite"></div>
+      <footer class="workspace-footer"><span>MADE FOR THE PLACES YOU DREAM OF</span><span>✦ &nbsp; KEEP WANDERING</span></footer>
+    </section>
+  </main>
+
+  <div id="modal-root"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
